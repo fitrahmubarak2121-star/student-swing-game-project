@@ -1,9 +1,9 @@
 # Tic-Tac-Toe Game with Java Swing, Login, Statistics, and Database
 
 ## Student Information
-* **Name:** [Input Your Name Here]
-* **Student ID:** [Input Your Student ID Here]
-* **Class:** [Input Your Class Here]
+* **Name:** Fitrah Mubarak Samsir
+* **Student ID:** 5026251111
+* **Class:** A
 * **Course:** ES234211 – Programming Fundamental
 
 ---
