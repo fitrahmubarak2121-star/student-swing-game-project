@@ -129,5 +129,5 @@ java -cp "bin;lib/*" Main
 ---
 
 ## Submission Media Links
-* **GitHub Repository:** [Insert Repository Link Here]
-* **YouTube Demo Video:** [Insert YouTube Video Link Here]
+* **GitHub Repository:** https://github.com/fitrahmubarak2121-star/student-swing-game-project/
+* **YouTube Demo Video:** https://www.youtube.com/watch?v=5q7Utwec9_c
